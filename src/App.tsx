@@ -6,6 +6,10 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import SubmitPage from "./pages/SubmitPage";
 import SuccessPage from "./pages/SuccessPage";
+import HowItWorksPage from "./pages/HowItWorksPage";
+import FAQsPage from "./pages/FAQsPage";
+import CategoriesPage from "./pages/CategoriesPage";
+import PricingPage from "./pages/PricingPage";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -18,6 +22,10 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
+          <Route path="/how-it-works" element={<HowItWorksPage />} />
+          <Route path="/faqs" element={<FAQsPage />} />
+          <Route path="/categories" element={<CategoriesPage />} />
+          <Route path="/pricing" element={<PricingPage />} />
           <Route path="/submit" element={<SubmitPage />} />
           <Route path="/success" element={<SuccessPage />} />
           <Route path="*" element={<NotFound />} />

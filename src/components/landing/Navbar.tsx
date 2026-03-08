@@ -3,6 +3,13 @@ import { Button } from "@/components/ui/button";
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 
+const navLinks = [
+  { label: "How It Works", href: "/how-it-works" },
+  { label: "Categories", href: "/categories" },
+  { label: "Pricing", href: "/pricing" },
+  { label: "FAQs", href: "/faqs" },
+];
+
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
@@ -28,12 +35,17 @@ const Navbar = () => {
 
         {/* Desktop */}
         <div className="hidden md:flex items-center gap-8">
-          <a href="#how-it-works" className="text-sm font-body text-muted-foreground hover:text-foreground transition-colors">How It Works</a>
-          <a href="#categories" className="text-sm font-body text-muted-foreground hover:text-foreground transition-colors">Categories</a>
-          <a href="#pricing" className="text-sm font-body text-muted-foreground hover:text-foreground transition-colors">Pricing</a>
-          <a href="#faq" className="text-sm font-body text-muted-foreground hover:text-foreground transition-colors">FAQ</a>
+          {navLinks.map((link) => (
+            <Link
+              key={link.href}
+              to={link.href}
+              className="text-sm font-body text-muted-foreground hover:text-foreground transition-colors"
+            >
+              {link.label}
+            </Link>
+          ))}
           <Button variant="hero" size="sm" asChild>
-            <Link to="/submit">Get Listed</Link>
+            <Link to="/submit">List Your Business</Link>
           </Button>
         </div>
 
@@ -46,12 +58,18 @@ const Navbar = () => {
       {/* Mobile menu */}
       {open && (
         <div className="md:hidden bg-background/95 backdrop-blur-xl border-b border-border px-4 pb-6 space-y-4">
-          <a href="#how-it-works" onClick={() => setOpen(false)} className="block text-sm font-body text-muted-foreground">How It Works</a>
-          <a href="#categories" onClick={() => setOpen(false)} className="block text-sm font-body text-muted-foreground">Categories</a>
-          <a href="#pricing" onClick={() => setOpen(false)} className="block text-sm font-body text-muted-foreground">Pricing</a>
-          <a href="#faq" onClick={() => setOpen(false)} className="block text-sm font-body text-muted-foreground">FAQ</a>
+          {navLinks.map((link) => (
+            <Link
+              key={link.href}
+              to={link.href}
+              onClick={() => setOpen(false)}
+              className="block text-sm font-body text-muted-foreground"
+            >
+              {link.label}
+            </Link>
+          ))}
           <Button variant="hero" size="sm" className="w-full" asChild>
-            <Link to="/submit" onClick={() => setOpen(false)}>Get Listed</Link>
+            <Link to="/submit" onClick={() => setOpen(false)}>List Your Business</Link>
           </Button>
         </div>
       )}
