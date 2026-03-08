@@ -1,6 +1,8 @@
 import { useState, useEffect } from "react";
 import { useSearchParams, useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
+import { supabase } from "@/integrations/supabase/client";
+import { useToast } from "@/hooks/use-toast";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -53,9 +55,36 @@ const SubmitPage = () => {
     }
   };
 
-  const handleSubmit = () => {
-    // Will integrate Stripe later
-    navigate("/success");
+  const { toast } = useToast();
+  const [submitting, setSubmitting] = useState(false);
+
+  const handleSubmit = async () => {
+    setSubmitting(true);
+    try {
+      const { data, error } = await supabase.functions.invoke("create-checkout", {
+        body: {
+          packageId: pkg,
+          category,
+          form,
+          origin: window.location.origin,
+        },
+      });
+
+      if (error) throw error;
+      if (data?.url) {
+        window.location.href = data.url;
+      } else {
+        throw new Error("No checkout URL returned");
+      }
+    } catch (err: unknown) {
+      console.error("Checkout error:", err);
+      toast({
+        title: "Payment error",
+        description: "Something went wrong. Please try again.",
+        variant: "destructive",
+      });
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -278,8 +307,8 @@ const SubmitPage = () => {
                   )}
                 </div>
 
-                <Button variant="hero" className="w-full mt-6 py-6 text-base" onClick={handleSubmit}>
-                  Pay £{selectedPkg?.price} & Submit Listing
+                <Button variant="hero" className="w-full mt-6 py-6 text-base" onClick={handleSubmit} disabled={submitting}>
+                  {submitting ? "Processing..." : `Pay £${selectedPkg?.price} & Submit Listing`}
                 </Button>
               </div>
             )}

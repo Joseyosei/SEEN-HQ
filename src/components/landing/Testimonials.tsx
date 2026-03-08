@@ -27,12 +27,15 @@ const Testimonials = () => {
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: i * 0.1 }}
+              transition={{ delay: i * 0.08 }}
               className="rounded-2xl p-8 bg-gradient-card border border-border"
             >
               <div className="flex gap-1 mb-4">
                 {[...Array(5)].map((_, j) => (
-                  <Star key={j} className="w-4 h-4 fill-primary text-primary" />
+                  <Star
+                    key={j}
+                    className={`w-4 h-4 ${j < t.rating ? "fill-primary text-primary" : "fill-muted text-muted"}`}
+                  />
                 ))}
               </div>
               <p className="text-foreground/90 font-body mb-6 leading-relaxed">
