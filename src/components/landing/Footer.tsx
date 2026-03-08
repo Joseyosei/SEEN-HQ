@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import { Instagram } from "lucide-react";
 
 const Footer = () => {
   return (
@@ -23,10 +22,12 @@ const Footer = () => {
           <div>
             <h4 className="font-heading font-bold text-sm mb-4 uppercase tracking-wider text-muted-foreground">Links</h4>
             <ul className="space-y-2 font-body text-sm">
-              <li><a href="#how-it-works" className="text-foreground/80 hover:text-primary transition-colors">How It Works</a></li>
-              <li><a href="#categories" className="text-foreground/80 hover:text-primary transition-colors">Categories</a></li>
-              <li><a href="#pricing" className="text-foreground/80 hover:text-primary transition-colors">Pricing</a></li>
-              <li><a href="#faq" className="text-foreground/80 hover:text-primary transition-colors">FAQ</a></li>
+              <li><Link to="/how-it-works" className="text-foreground/80 hover:text-primary transition-colors">How It Works</Link></li>
+              <li><Link to="/categories" className="text-foreground/80 hover:text-primary transition-colors">Categories</Link></li>
+              <li><Link to="/pricing" className="text-foreground/80 hover:text-primary transition-colors">Pricing</Link></li>
+              <li><Link to="/faqs" className="text-foreground/80 hover:text-primary transition-colors">FAQs</Link></li>
+              <li><Link to="/submit" className="text-foreground/80 hover:text-primary transition-colors">Submit a Listing</Link></li>
+              <li><a href="mailto:hello@promoteme.co.uk" className="text-foreground/80 hover:text-primary transition-colors">Contact</a></li>
             </ul>
           </div>
 
