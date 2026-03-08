@@ -26,45 +26,53 @@ const ResultsPage = () => {
 
       <section className="py-20">
         <div className="container px-4 max-w-5xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-6">
-            {CASE_STUDIES.map((cs, i) => (
-              <motion.div
-                key={cs.business}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.08 }}
-                className={`rounded-2xl border border-border bg-gradient-card p-8`}
-              >
-                <div className="flex items-center justify-between mb-4">
-                  <div>
-                    <h3 className="font-heading font-bold text-lg">{cs.business}</h3>
-                    <p className="text-xs text-muted-foreground">{cs.category} · {cs.package}</p>
+          {CASE_STUDIES.length === 0 ? (
+            <div className="text-center py-16">
+              <TrendingUp className="w-16 h-16 text-muted-foreground/30 mx-auto mb-4" />
+              <h3 className="text-xl font-heading font-bold mb-2">No case studies yet</h3>
+              <p className="text-muted-foreground font-body mb-6">
+                Be our first success story - results will be showcased here.
+              </p>
+            </div>
+          ) : (
+            <div className="grid md:grid-cols-2 gap-6">
+              {CASE_STUDIES.map((cs, i) => (
+                <motion.div
+                  key={cs.business}
+                  initial={{ opacity: 0, y: 30 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: i * 0.08 }}
+                  className={`rounded-2xl border border-border bg-gradient-card p-8`}
+                >
+                  <div className="flex items-center justify-between mb-4">
+                    <div>
+                      <h3 className="font-heading font-bold text-lg">{cs.business}</h3>
+                      <p className="text-xs text-muted-foreground">{cs.category} · {cs.package}</p>
+                    </div>
                   </div>
-                </div>
-
-                <div className="grid grid-cols-3 gap-3 mb-6">
-                  <div className="rounded-xl bg-muted/50 p-3 text-center">
-                    <Eye className="w-4 h-4 mx-auto mb-1 text-primary" />
-                    <p className="font-heading font-extrabold text-lg">{cs.views}</p>
-                    <p className="text-[10px] text-muted-foreground">Views</p>
+                  <div className="grid grid-cols-3 gap-3 mb-6">
+                    <div className="rounded-xl bg-muted/50 p-3 text-center">
+                      <Eye className="w-4 h-4 mx-auto mb-1 text-primary" />
+                      <p className="font-heading font-extrabold text-lg">{cs.views}</p>
+                      <p className="text-[10px] text-muted-foreground">Views</p>
+                    </div>
+                    <div className="rounded-xl bg-muted/50 p-3 text-center">
+                      <TrendingUp className="w-4 h-4 mx-auto mb-1 text-primary" />
+                      <p className="font-heading font-extrabold text-lg">{cs.engagement}</p>
+                      <p className="text-[10px] text-muted-foreground">Engagement</p>
+                    </div>
+                    <div className="rounded-xl bg-muted/50 p-3 text-center">
+                      <Share2 className="w-4 h-4 mx-auto mb-1 text-primary" />
+                      <p className="font-heading font-extrabold text-lg">{cs.reach}</p>
+                      <p className="text-[10px] text-muted-foreground">Reach</p>
+                    </div>
                   </div>
-                  <div className="rounded-xl bg-muted/50 p-3 text-center">
-                    <TrendingUp className="w-4 h-4 mx-auto mb-1 text-primary" />
-                    <p className="font-heading font-extrabold text-lg">{cs.engagement}</p>
-                    <p className="text-[10px] text-muted-foreground">Engagement</p>
-                  </div>
-                  <div className="rounded-xl bg-muted/50 p-3 text-center">
-                    <Share2 className="w-4 h-4 mx-auto mb-1 text-primary" />
-                    <p className="font-heading font-extrabold text-lg">{cs.reach}</p>
-                    <p className="text-[10px] text-muted-foreground">Reach</p>
-                  </div>
-                </div>
-
-                <p className="text-sm text-foreground/80 font-body italic">"{cs.quote}"</p>
-              </motion.div>
-            ))}
-          </div>
+                  <p className="text-sm text-foreground/80 font-body italic">"{cs.quote}"</p>
+                </motion.div>
+              ))}
+            </div>
+          )}
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
