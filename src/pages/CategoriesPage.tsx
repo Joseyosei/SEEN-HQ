@@ -54,8 +54,8 @@ const CategoriesPage = () => {
                 className="rounded-2xl border border-border overflow-hidden flex flex-col"
               >
                 <div className="group relative h-48 overflow-hidden">
-                  <img src={cat.image} alt={cat.label} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
+                  <img src={cat.image} alt={cat.label} className="w-full h-full object-cover group-hover:scale-110 group-hover:brightness-110 transition-all duration-700 ease-out" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent group-hover:via-background/30 transition-all duration-500" />
                 </div>
                 <div className="p-8 pt-4 flex flex-col flex-1">
                   <h3 className="text-xl font-heading font-bold mb-2">{cat.label}</h3>
