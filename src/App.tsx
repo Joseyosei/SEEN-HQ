@@ -10,6 +10,7 @@ import HowItWorksPage from "./pages/HowItWorksPage";
 import FAQsPage from "./pages/FAQsPage";
 import CategoriesPage from "./pages/CategoriesPage";
 import PricingPage from "./pages/PricingPage";
+import MediaHubPage from "./pages/MediaHubPage";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -28,6 +29,7 @@ const App = () => (
           <Route path="/pricing" element={<PricingPage />} />
           <Route path="/submit" element={<SubmitPage />} />
           <Route path="/success" element={<SuccessPage />} />
+          <Route path="/media-hub" element={<MediaHubPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
