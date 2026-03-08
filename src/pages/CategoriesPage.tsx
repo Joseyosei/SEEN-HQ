@@ -35,7 +35,7 @@ const CategoriesPage = () => {
             What Can We <span className="text-gradient-orange">Promote?</span>
           </motion.h1>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto font-body">
-            From local restaurants to luxury properties — if you want it seen, we'll promote it.
+            From local restaurants to luxury properties - if you want it seen, we'll promote it.
           </p>
         </div>
       </section>

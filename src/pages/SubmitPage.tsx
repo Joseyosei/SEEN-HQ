@@ -262,7 +262,7 @@ const SubmitPage = () => {
                     </div>
                     <div className="text-right">
                       <p className="text-xs text-muted-foreground">Package</p>
-                      <p className="font-heading font-bold">{selectedPkg?.name} — £{selectedPkg?.price}</p>
+                      <p className="font-heading font-bold">{selectedPkg?.name} - £{selectedPkg?.price}</p>
                     </div>
                   </div>
                   <div className="grid md:grid-cols-2 gap-3 text-sm">

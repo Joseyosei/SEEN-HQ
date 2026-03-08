@@ -12,7 +12,7 @@ const Footer = () => {
               </span>
             </Link>
             <p className="text-muted-foreground font-body max-w-sm mb-4">
-              We film, we post, we promote — you get results. Professional short-form video promotion for UK businesses and sellers.
+              We film, we post, we promote - you get results. Professional short-form video promotion for UK businesses and sellers.
             </p>
             <p className="text-muted-foreground text-sm font-body">
               hello@promoteme.co.uk

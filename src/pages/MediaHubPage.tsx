@@ -259,7 +259,7 @@ const MediaHubPage = () => {
               <Play className="w-16 h-16 text-muted-foreground/30 mx-auto mb-4" />
               <h3 className="text-xl font-heading font-bold mb-2">No videos yet</h3>
               <p className="text-muted-foreground font-body mb-6">
-                Check back soon — new promotional content is added regularly.
+                Check back soon - new promotional content is added regularly.
               </p>
               <Button variant="hero" asChild>
                 <Link to="/submit">Get Your Promo Made</Link>

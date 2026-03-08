@@ -7,7 +7,7 @@ const ContactPage = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
-        title="Contact Us — Promote Me"
+        title="Contact Us - Promote Me"
         description="Get in touch with the Promote Me team. Free consultations for businesses looking for professional video promotion."
         path="/contact"
       />

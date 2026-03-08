@@ -33,7 +33,7 @@ const Hero = () => {
           </h1>
 
           <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 font-body">
-            We film, we post, we promote — you get results. Professional short-form video content for your business, property, or product.
+            We film, we post, we promote - you get results. Professional short-form video content for your business, property, or product.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

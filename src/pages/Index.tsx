@@ -15,7 +15,7 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
-        title="Promote Me — Professional Video Promotion for UK Businesses"
+        title="Promote Me - Professional Video Promotion for UK Businesses"
         description="Get seen. Get sold. Professional short-form video content for your business, property, or product. Filmed with Meta AI Glasses."
         path="/"
       />

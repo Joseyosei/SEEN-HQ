@@ -3,6 +3,7 @@ import { Star } from "lucide-react";
 import { TESTIMONIALS } from "@/lib/constants";
 
 const Testimonials = () => {
+  if (TESTIMONIALS.length === 0) return null;
   return (
     <section className="py-24 bg-gradient-hero">
       <div className="container px-4">

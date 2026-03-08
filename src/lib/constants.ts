@@ -89,7 +89,7 @@ export const FAQ_ITEMS = [
   },
   {
     question: "Is this a subscription?",
-    answer: "No — all our packages are one-time fees. Pay once, get promoted. You can always come back and book another listing whenever you like.",
+    answer: "No - all our packages are one-time fees. Pay once, get promoted. You can always come back and book another listing whenever you like.",
   },
   {
     question: "What areas do you cover?",
@@ -97,41 +97,4 @@ export const FAQ_ITEMS = [
   },
 ];
 
-export const TESTIMONIALS = [
-  {
-    name: "Sarah Mitchell",
-    category: "Restaurant Owner",
-    rating: 5,
-    quote: "Promote Me got our new restaurant in front of thousands of people in just one week. The video content was incredible — authentic and engaging.",
-  },
-  {
-    name: "James Okafor",
-    category: "Property Seller",
-    rating: 5,
-    quote: "I listed my flat and within days had more enquiries than I'd had in a month. The first-person video tour was a game-changer.",
-  },
-  {
-    name: "Priya Sharma",
-    category: "Boutique Owner",
-    rating: 5,
-    quote: "The Mega Promo package was worth every penny. My brand reached audiences I never could have on my own. Highly recommend!",
-  },
-  {
-    name: "Marcus Chen",
-    category: "Tech Startup Founder",
-    rating: 5,
-    quote: "We launched our product with the Full Promo and it went semi-viral overnight. Best marketing spend we've made this year.",
-  },
-  {
-    name: "Amara Johnson",
-    category: "Event Organiser",
-    rating: 4,
-    quote: "The Mega Promo for our festival was outstanding. We sold out 3 days earlier than expected thanks to the social buzz.",
-  },
-  {
-    name: "Daniel Evans",
-    category: "Car Dealer",
-    rating: 5,
-    quote: "The walkthrough video of our showroom brought in serious buyers. Two cars sold within the first week of posting.",
-  },
-];
+export const TESTIMONIALS: { name: string; category: string; rating: number; quote: string }[] = [];
