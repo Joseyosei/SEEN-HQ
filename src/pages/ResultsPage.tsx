@@ -5,68 +5,7 @@ import { Link } from "react-router-dom";
 import Navbar from "@/components/landing/Navbar";
 import Footer from "@/components/landing/Footer";
 
-const CASE_STUDIES = [
-  {
-    business: "Bella's Kitchen",
-    category: "Restaurant",
-    package: "Full Promo",
-    views: "125K",
-    engagement: "8.2%",
-    reach: "45K",
-    quote: "Bookings went through the roof after the video dropped. We had a waitlist for the first time ever.",
-    gradient: "from-primary/20 to-primary/5",
-  },
-  {
-    business: "Urban Nest Properties",
-    category: "Property",
-    package: "Mega Promo",
-    views: "340K",
-    engagement: "6.7%",
-    reach: "120K",
-    quote: "The flat sold within 2 weeks. The video tour gave buyers real confidence before visiting.",
-    gradient: "from-accent/20 to-accent/5",
-  },
-  {
-    business: "FitFlow Studio",
-    category: "Health & Wellness",
-    package: "Full Promo",
-    views: "89K",
-    engagement: "11.3%",
-    reach: "32K",
-    quote: "We gained 200+ new members in the first month. The content was authentic and really resonated.",
-    gradient: "from-primary/20 to-primary/5",
-  },
-  {
-    business: "Drip Auto Detailing",
-    category: "Cars & Vehicles",
-    package: "Basic Promo",
-    views: "67K",
-    engagement: "9.1%",
-    reach: "28K",
-    quote: "One video turned into a viral moment. Enquiries haven't stopped since.",
-    gradient: "from-accent/20 to-accent/5",
-  },
-  {
-    business: "Luxe Threads Boutique",
-    category: "Fashion & Retail",
-    package: "Mega Promo",
-    views: "210K",
-    engagement: "7.8%",
-    reach: "85K",
-    quote: "Our online orders tripled. The content showed the vibe of our store perfectly.",
-    gradient: "from-primary/20 to-primary/5",
-  },
-  {
-    business: "CodeCraft Academy",
-    category: "Education & Coaching",
-    package: "Full Promo",
-    views: "56K",
-    engagement: "12.4%",
-    reach: "22K",
-    quote: "Enrolments jumped 40% after the campaign. Parents loved seeing the real classroom environment.",
-    gradient: "from-accent/20 to-accent/5",
-  },
-];
+const CASE_STUDIES: { business: string; category: string; package: string; views: string; engagement: string; reach: string; quote: string; gradient: string }[] = [];
 
 const ResultsPage = () => {
   return (
