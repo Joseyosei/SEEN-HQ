@@ -2,10 +2,10 @@ import { motion } from "framer-motion";
 import { Eye, Building2, TrendingUp, Users } from "lucide-react";
 
 const STATS = [
-  { icon: Building2, value: "500+", label: "Businesses Promoted" },
-  { icon: Eye, value: "1M+", label: "Views Generated" },
+  { icon: Building2, value: "0", label: "Businesses Promoted" },
+  { icon: Eye, value: "0", label: "Views Generated" },
   { icon: TrendingUp, value: "10+", label: "Categories Covered" },
-  { icon: Users, value: "98%", label: "Client Satisfaction" },
+  { icon: Users, value: "0%", label: "Client Satisfaction" },
 ];
 
 const StatsBar = () => {
