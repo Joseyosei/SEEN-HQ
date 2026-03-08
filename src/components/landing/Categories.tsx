@@ -31,12 +31,11 @@ const Categories = () => {
             >
               <Link
                 to={`/submit?category=${cat.id}`}
-                className="group flex flex-col items-center gap-3 p-6 rounded-xl bg-gradient-card border border-border hover:border-primary/50 transition-all duration-300 card-glow"
+                className="group relative overflow-hidden flex items-end h-36 rounded-xl border border-border hover:border-primary/50 transition-all duration-300 card-glow"
               >
-                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary/20 transition-colors">
-                  <cat.icon className="w-6 h-6" />
-                </div>
-                <span className="text-sm font-heading font-semibold text-center leading-tight">
+                <img src={cat.image} alt={cat.label} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
+                <span className="relative z-10 text-sm font-heading font-semibold text-white p-4 text-center w-full leading-tight">
                   {cat.label}
                 </span>
               </Link>
