@@ -136,8 +136,8 @@ const SubmitPage = () => {
                           : "border-border hover:border-primary/30 hover:shadow-lg hover:shadow-primary/10"
                       }`}
                     >
-                      <img src={cat.image} alt={cat.label} className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out" />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
+                      <img src={cat.image} alt={cat.label} className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 group-hover:brightness-110 transition-all duration-700 ease-out" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent group-hover:from-black/70 group-hover:via-black/20 transition-all duration-500" />
                       <span className="relative z-10 text-xs font-heading font-semibold text-white p-3 text-center w-full">{cat.label}</span>
                     </button>
                   ))}
