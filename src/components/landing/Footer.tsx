@@ -26,6 +26,7 @@ const Footer = () => {
               <li><Link to="/categories" className="text-foreground/80 hover:text-primary transition-colors">Categories</Link></li>
               <li><Link to="/pricing" className="text-foreground/80 hover:text-primary transition-colors">Pricing</Link></li>
               <li><Link to="/faqs" className="text-foreground/80 hover:text-primary transition-colors">FAQs</Link></li>
+              <li><Link to="/media-hub" className="text-foreground/80 hover:text-primary transition-colors">Media Hub</Link></li>
               <li><Link to="/submit" className="text-foreground/80 hover:text-primary transition-colors">Submit a Listing</Link></li>
               <li><a href="mailto:hello@promoteme.co.uk" className="text-foreground/80 hover:text-primary transition-colors">Contact</a></li>
             </ul>
