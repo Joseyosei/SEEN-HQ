@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { Settings } from "lucide-react";
 
 const Footer = () => {
   return (
@@ -52,10 +53,13 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-border text-center">
+        <div className="mt-12 pt-8 border-t border-border flex items-center justify-between">
           <p className="text-muted-foreground text-xs font-body">
             © {new Date().getFullYear()} Promote Me. All rights reserved.
           </p>
+          <Link to="/admin/login" className="text-muted-foreground/40 hover:text-muted-foreground transition-colors" aria-label="Admin">
+            <Settings className="w-4 h-4" />
+          </Link>
         </div>
       </div>
     </footer>
