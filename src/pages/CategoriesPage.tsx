@@ -1,34 +1,23 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import {
-  Building2,
-  Home,
-  UtensilsCrossed,
-  Car,
-  CalendarDays,
-  Briefcase,
-  ShoppingBag,
-  Heart,
-  Cpu,
-  GraduationCap,
-  ArrowRight,
-} from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Navbar from "@/components/landing/Navbar";
 import Footer from "@/components/landing/Footer";
+import { CATEGORIES } from "@/lib/constants";
 
-const categories = [
-  { id: "businesses", icon: Building2, name: "Businesses & Brands", desc: "Get your brand in front of thousands of local and national customers." },
-  { id: "property", icon: Home, name: "Property (Houses / Apartments / Commercial)", desc: "Sell faster with a professional short-form video tour of your property." },
-  { id: "restaurants", icon: UtensilsCrossed, name: "Restaurants & Food", desc: "Showcase your menu, atmosphere, and deals to hungry local audiences." },
-  { id: "cars", icon: Car, name: "Cars & Vehicles", desc: "Reach serious buyers with a dynamic video walkthrough of your vehicle." },
-  { id: "events", icon: CalendarDays, name: "Events & Experiences", desc: "Sell more tickets and build hype for your upcoming event." },
-  { id: "services", icon: Briefcase, name: "Services & Freelancers", desc: "Promote your skills and services to clients actively searching online." },
-  { id: "fashion", icon: ShoppingBag, name: "Fashion & Retail", desc: "Put your products in front of style-conscious shoppers on every platform." },
-  { id: "health", icon: Heart, name: "Health & Wellness", desc: "Reach people who are actively investing in their wellbeing." },
-  { id: "tech", icon: Cpu, name: "Tech & Gadgets", desc: "Showcase your product to an engaged, tech-savvy audience." },
-  { id: "education", icon: GraduationCap, name: "Education & Coaching", desc: "Grow your student base with compelling promotional content." },
-];
+const categoryDescs: Record<string, string> = {
+  businesses: "Get your brand in front of thousands of local and national customers.",
+  property: "Sell faster with a professional short-form video tour of your property.",
+  restaurants: "Showcase your menu, atmosphere, and deals to hungry local audiences.",
+  cars: "Reach serious buyers with a dynamic video walkthrough of your vehicle.",
+  events: "Sell more tickets and build hype for your upcoming event.",
+  services: "Promote your skills and services to clients actively searching online.",
+  fashion: "Put your products in front of style-conscious shoppers on every platform.",
+  health: "Reach people who are actively investing in their wellbeing.",
+  tech: "Showcase your product to an engaged, tech-savvy audience.",
+  education: "Grow your student base with compelling promotional content.",
+};
 
 const CategoriesPage = () => {
   return (
@@ -55,25 +44,28 @@ const CategoriesPage = () => {
       <section className="py-16">
         <div className="container px-4">
           <div className="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
-            {categories.map((cat, i) => (
+            {CATEGORIES.map((cat, i) => (
               <motion.div
                 key={cat.id}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.05 }}
-                className="rounded-2xl border border-border bg-gradient-card p-8 flex flex-col"
+                className="rounded-2xl border border-border overflow-hidden flex flex-col"
               >
-                <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-primary/10 text-primary mb-5">
-                  <cat.icon className="w-7 h-7" />
+                <div className="relative h-48 overflow-hidden">
+                  <img src={cat.image} alt={cat.label} className="w-full h-full object-cover" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
                 </div>
-                <h3 className="text-xl font-heading font-bold mb-2">{cat.name}</h3>
-                <p className="text-muted-foreground font-body mb-6 flex-1">{cat.desc}</p>
-                <Button variant="hero" size="sm" className="self-start" asChild>
-                  <Link to={`/submit?category=${cat.id}`}>
-                    List in this category <ArrowRight className="w-4 h-4 ml-1" />
-                  </Link>
-                </Button>
+                <div className="p-8 pt-4 flex flex-col flex-1">
+                  <h3 className="text-xl font-heading font-bold mb-2">{cat.label}</h3>
+                  <p className="text-muted-foreground font-body mb-6 flex-1">{categoryDescs[cat.id] || ""}</p>
+                  <Button variant="hero" size="sm" className="self-start" asChild>
+                    <Link to={`/submit?category=${cat.id}`}>
+                      List in this category <ArrowRight className="w-4 h-4 ml-1" />
+                    </Link>
+                  </Button>
+                </div>
               </motion.div>
             ))}
           </div>

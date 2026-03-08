@@ -1,16 +1,27 @@
 import { Building2, Home, UtensilsCrossed, Car, PartyPopper, Wrench, Shirt, HeartPulse, Cpu, GraduationCap } from "lucide-react";
 
+import businessesImg from "@/assets/categories/businesses.jpg";
+import propertyImg from "@/assets/categories/property.jpg";
+import restaurantsImg from "@/assets/categories/restaurants.jpg";
+import carsImg from "@/assets/categories/cars.jpg";
+import eventsImg from "@/assets/categories/events.jpg";
+import servicesImg from "@/assets/categories/services.jpg";
+import fashionImg from "@/assets/categories/fashion.jpg";
+import healthImg from "@/assets/categories/health.jpg";
+import techImg from "@/assets/categories/tech.jpg";
+import educationImg from "@/assets/categories/education.jpg";
+
 export const CATEGORIES = [
-  { id: "businesses", label: "Businesses & Brands", icon: Building2 },
-  { id: "property", label: "Property", icon: Home },
-  { id: "restaurants", label: "Restaurants & Food", icon: UtensilsCrossed },
-  { id: "cars", label: "Cars & Vehicles", icon: Car },
-  { id: "events", label: "Events & Experiences", icon: PartyPopper },
-  { id: "services", label: "Services & Freelancers", icon: Wrench },
-  { id: "fashion", label: "Fashion & Retail", icon: Shirt },
-  { id: "health", label: "Health & Wellness", icon: HeartPulse },
-  { id: "tech", label: "Tech & Gadgets", icon: Cpu },
-  { id: "education", label: "Education & Coaching", icon: GraduationCap },
+  { id: "businesses", label: "Businesses & Brands", icon: Building2, image: businessesImg },
+  { id: "property", label: "Property", icon: Home, image: propertyImg },
+  { id: "restaurants", label: "Restaurants & Food", icon: UtensilsCrossed, image: restaurantsImg },
+  { id: "cars", label: "Cars & Vehicles", icon: Car, image: carsImg },
+  { id: "events", label: "Events & Experiences", icon: PartyPopper, image: eventsImg },
+  { id: "services", label: "Services & Freelancers", icon: Wrench, image: servicesImg },
+  { id: "fashion", label: "Fashion & Retail", icon: Shirt, image: fashionImg },
+  { id: "health", label: "Health & Wellness", icon: HeartPulse, image: healthImg },
+  { id: "tech", label: "Tech & Gadgets", icon: Cpu, image: techImg },
+  { id: "education", label: "Education & Coaching", icon: GraduationCap, image: educationImg },
 ] as const;
 
 export const PACKAGES = [

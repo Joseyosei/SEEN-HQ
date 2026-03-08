@@ -130,14 +130,15 @@ const SubmitPage = () => {
                     <button
                       key={cat.id}
                       onClick={() => setCategory(cat.id)}
-                      className={`flex flex-col items-center gap-3 p-5 rounded-xl border transition-all ${
+                      className={`relative overflow-hidden flex flex-col items-end justify-end h-32 rounded-xl border transition-all ${
                         category === cat.id
-                          ? "border-primary bg-primary/10"
-                          : "border-border bg-gradient-card hover:border-primary/30"
+                          ? "border-primary ring-2 ring-primary"
+                          : "border-border hover:border-primary/30"
                       }`}
                     >
-                      <cat.icon className={`w-6 h-6 ${category === cat.id ? "text-primary" : "text-muted-foreground"}`} />
-                      <span className="text-xs font-heading font-semibold text-center">{cat.label}</span>
+                      <img src={cat.image} alt={cat.label} className="absolute inset-0 w-full h-full object-cover" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
+                      <span className="relative z-10 text-xs font-heading font-semibold text-white p-3 text-center w-full">{cat.label}</span>
                     </button>
                   ))}
                 </div>
