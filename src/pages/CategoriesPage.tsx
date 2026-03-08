@@ -53,8 +53,8 @@ const CategoriesPage = () => {
                 transition={{ delay: i * 0.05 }}
                 className="rounded-2xl border border-border overflow-hidden flex flex-col"
               >
-                <div className="relative h-48 overflow-hidden">
-                  <img src={cat.image} alt={cat.label} className="w-full h-full object-cover" />
+                <div className="group relative h-48 overflow-hidden">
+                  <img src={cat.image} alt={cat.label} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out" />
                   <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
                 </div>
                 <div className="p-8 pt-4 flex flex-col flex-1">
