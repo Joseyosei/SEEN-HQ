@@ -5,12 +5,12 @@ import { Menu, X, Sun, Moon } from "lucide-react";
 import { useTheme } from "next-themes";
 
 const navLinks = [
-  { label: "How It Works", href: "/how-it-works" },
   { label: "Categories", href: "/categories" },
+  { label: "Contact", href: "/contact" },
+  { label: "How It Works", href: "/how-it-works" },
+  { label: "Media Hub", href: "/media-hub" },
   { label: "Pricing", href: "/pricing" },
   { label: "Results", href: "/results" },
-  { label: "Media Hub", href: "/media-hub" },
-  { label: "Contact", href: "/contact" },
 ];
 
 const Navbar = () => {
