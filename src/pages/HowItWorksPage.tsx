@@ -25,7 +25,7 @@ const steps = [
     icon: Rocket,
     title: "We Post & You Get Seen",
     description:
-      "Your promo goes live across TikTok, Instagram Reels, YouTube Shorts, and more — reaching thousands of potential customers.",
+      "Your promo goes live across TikTok, Instagram Reels, YouTube Shorts, and more - reaching thousands of potential customers.",
   },
 ];
 
@@ -53,7 +53,7 @@ const HowItWorksPage = () => {
             How Promote Me <span className="text-gradient-orange">Works</span>
           </motion.h1>
           <p className="text-muted-foreground text-lg max-w-xl mx-auto mb-8 font-body">
-            From submission to social media — we handle everything.
+            From submission to social media - we handle everything.
           </p>
           <Button variant="hero" size="lg" asChild>
             <Link to="/submit">Start Your Listing</Link>

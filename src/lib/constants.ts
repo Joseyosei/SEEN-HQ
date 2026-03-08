@@ -89,7 +89,7 @@ export const FAQ_ITEMS = [
   },
   {
     question: "Is this a subscription?",
-    answer: "No — all our packages are one-time fees. Pay once, get promoted. You can always come back and book another listing whenever you like.",
+    answer: "No - all our packages are one-time fees. Pay once, get promoted. You can always come back and book another listing whenever you like.",
   },
   {
     question: "What areas do you cover?",
@@ -102,7 +102,7 @@ export const TESTIMONIALS = [
     name: "Sarah Mitchell",
     category: "Restaurant Owner",
     rating: 5,
-    quote: "Promote Me got our new restaurant in front of thousands of people in just one week. The video content was incredible — authentic and engaging.",
+    quote: "Promote Me got our new restaurant in front of thousands of people in just one week. The video content was incredible - authentic and engaging.",
   },
   {
     name: "James Okafor",
