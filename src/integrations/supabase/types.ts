@@ -14,6 +14,87 @@ export type Database = {
   }
   public: {
     Tables: {
+      contact_submissions: {
+        Row: {
+          created_at: string
+          email: string
+          id: string
+          message: string
+          name: string
+          status: string | null
+        }
+        Insert: {
+          created_at?: string
+          email: string
+          id?: string
+          message: string
+          name: string
+          status?: string | null
+        }
+        Update: {
+          created_at?: string
+          email?: string
+          id?: string
+          message?: string
+          name?: string
+          status?: string | null
+        }
+        Relationships: []
+      }
+      listings: {
+        Row: {
+          category: string
+          created_at: string
+          description: string
+          email: string
+          id: string
+          location: string | null
+          name: string
+          notes: string | null
+          package: string
+          phone: string | null
+          selling_points: string[] | null
+          status: string | null
+          stripe_payment_status: string | null
+          stripe_session_id: string | null
+          website: string | null
+        }
+        Insert: {
+          category: string
+          created_at?: string
+          description: string
+          email: string
+          id?: string
+          location?: string | null
+          name: string
+          notes?: string | null
+          package: string
+          phone?: string | null
+          selling_points?: string[] | null
+          status?: string | null
+          stripe_payment_status?: string | null
+          stripe_session_id?: string | null
+          website?: string | null
+        }
+        Update: {
+          category?: string
+          created_at?: string
+          description?: string
+          email?: string
+          id?: string
+          location?: string | null
+          name?: string
+          notes?: string | null
+          package?: string
+          phone?: string | null
+          selling_points?: string[] | null
+          status?: string | null
+          stripe_payment_status?: string | null
+          stripe_session_id?: string | null
+          website?: string | null
+        }
+        Relationships: []
+      }
       videos: {
         Row: {
           category: string | null
