@@ -9,14 +9,14 @@ const Footer = () => {
           <div className="md:col-span-2">
             <Link to="/" className="inline-block mb-4">
               <span className="text-2xl font-heading font-extrabold">
-                Promote<span className="text-gradient-orange">Me</span>
+                Seen<span className="text-gradient-orange">HQ</span>
               </span>
             </Link>
             <p className="text-muted-foreground font-body max-w-sm mb-4">
               We film, we post, we promote - you get results. Professional short-form video promotion for UK businesses and sellers.
             </p>
             <p className="text-muted-foreground text-sm font-body">
-              hello@promoteme.co.uk
+              hello@seenhq.co.uk
             </p>
           </div>
 
@@ -55,7 +55,7 @@ const Footer = () => {
 
         <div className="mt-12 pt-8 border-t border-border flex items-center justify-between">
           <p className="text-muted-foreground text-xs font-body">
-            © {new Date().getFullYear()} Promote Me. All rights reserved.
+            © {new Date().getFullYear()} Seen HQ. All rights reserved.
           </p>
           <Link to="/admin/login" className="text-muted-foreground/40 hover:text-muted-foreground transition-colors" aria-label="Admin">
             <Settings className="w-4 h-4" />

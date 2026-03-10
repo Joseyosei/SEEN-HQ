@@ -14,6 +14,8 @@ import PricingPage from "./pages/PricingPage";
 import MediaHubPage from "./pages/MediaHubPage";
 import ResultsPage from "./pages/ResultsPage";
 import ContactPage from "./pages/ContactPage";
+import AuthPage from "./pages/AuthPage";
+import DashboardPage from "./pages/DashboardPage";
 import AdminLogin from "./pages/AdminLogin";
 import AdminLayout from "./components/admin/AdminLayout";
 import AdminDashboard from "./pages/admin/AdminDashboard";
@@ -42,6 +44,9 @@ const App = () => (
             <Route path="/media-hub" element={<MediaHubPage />} />
             <Route path="/results" element={<ResultsPage />} />
             <Route path="/contact" element={<ContactPage />} />
+            <Route path="/login" element={<AuthPage />} />
+            <Route path="/signup" element={<AuthPage />} />
+            <Route path="/dashboard" element={<DashboardPage />} />
             <Route path="/admin/login" element={<AdminLogin />} />
             <Route path="/admin" element={<AdminLayout />}>
               <Route index element={<AdminDashboard />} />

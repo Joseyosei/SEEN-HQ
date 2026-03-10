@@ -17,7 +17,7 @@ const Testimonials = () => {
             Trusted by <span className="text-gradient-orange">sellers</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-xl mx-auto">
-            Hear from people who've used Promote Me to grow their reach.
+            Hear from people who've used Seen HQ to grow their reach.
           </p>
         </motion.div>
 

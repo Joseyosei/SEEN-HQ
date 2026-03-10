@@ -68,7 +68,7 @@ export const PACKAGES = [
 
 export const FAQ_ITEMS = [
   {
-    question: "How does Promote Me work?",
+    question: "How does Seen HQ work?",
     answer: "Simply choose your category, select a package, fill in your details, and pay the listing fee. We'll then film professional short-form video content for your listing and post it across social media platforms to maximise your exposure.",
   },
   {

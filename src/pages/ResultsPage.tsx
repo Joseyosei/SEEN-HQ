@@ -18,7 +18,7 @@ const ResultsPage = () => {
               Real <span className="text-gradient-orange">results</span>
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto font-body">
-              See how businesses like yours used Promote Me to drive views, engagement, and real-world growth.
+              See how businesses like yours used Seen HQ to drive views, engagement, and real-world growth.
             </p>
           </motion.div>
         </div>

@@ -59,7 +59,7 @@ const FAQ_PAGE_ITEMS = [
   {
     question: "How do I contact you if I have an issue?",
     answer:
-      "Email us at hello@promoteme.co.uk or use the contact form on our website. We respond within 1 working day.",
+      "Email us at hello@seenhq.co.uk or use the contact form on our website. We respond within 1 working day.",
   },
 ];
 
@@ -79,7 +79,7 @@ const FAQsPage = () => {
             Frequently Asked <span className="text-gradient-orange">Questions</span>
           </motion.h1>
           <p className="text-muted-foreground text-lg max-w-xl mx-auto font-body">
-            Everything you need to know about Promote Me.
+            Everything you need to know about Seen HQ.
           </p>
         </div>
       </section>
@@ -117,7 +117,7 @@ const FAQsPage = () => {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Button variant="hero" size="lg" asChild>
-              <a href="mailto:hello@promoteme.co.uk">Contact Us</a>
+              <a href="mailto:hello@seenhq.co.uk">Contact Us</a>
             </Button>
             <Button variant="hero-ghost" size="lg" asChild>
               <Link to="/pricing">See Pricing</Link>

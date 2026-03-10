@@ -6,7 +6,7 @@ interface SEOHeadProps {
   path?: string;
 }
 
-const BASE_URL = "https://promoteme.lovable.app";
+const BASE_URL = "https://seenhq.co.uk";
 
 const SEOHead = ({ title, description, path = "/" }: SEOHeadProps) => {
   useEffect(() => {
@@ -43,7 +43,7 @@ const SEOHead = ({ title, description, path = "/" }: SEOHeadProps) => {
     script.textContent = JSON.stringify({
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
-      name: "Promote Me",
+      name: "Seen HQ",
       description: "Professional short-form video promotion for businesses, properties, and products across the UK.",
       url: BASE_URL,
       areaServed: "GB",

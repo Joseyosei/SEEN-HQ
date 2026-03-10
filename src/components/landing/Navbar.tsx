@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { useState, useEffect } from "react";
 import { Menu, X, Sun, Moon } from "lucide-react";
 import { useTheme } from "next-themes";
+import seenHqIcon from "@/assets/seen-hq-icon.jpg";
 
 const navLinks = [
   { label: "Categories", href: "/categories" },
@@ -35,8 +36,9 @@ const Navbar = () => {
     >
       <div className="container px-4 h-16 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2">
+          <img src={seenHqIcon} alt="Seen HQ" className="w-8 h-8 rounded-lg object-cover" />
           <span className="text-xl font-heading font-extrabold">
-            Promote<span className="text-gradient-orange">Me</span>
+            Seen<span className="text-gradient-orange">HQ</span>
           </span>
         </Link>
 
