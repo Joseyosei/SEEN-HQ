@@ -79,7 +79,7 @@ const FAQsPage = () => {
             Frequently Asked <span className="text-gradient-orange">Questions</span>
           </motion.h1>
           <p className="text-muted-foreground text-lg max-w-xl mx-auto font-body">
-            Everything you need to know about Promote Me.
+            Everything you need to know about Seen HQ.
           </p>
         </div>
       </section>
