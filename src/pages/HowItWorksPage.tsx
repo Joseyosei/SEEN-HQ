@@ -50,7 +50,7 @@ const HowItWorksPage = () => {
             animate={{ opacity: 1, y: 0 }}
             className="text-5xl md:text-6xl font-heading font-extrabold mb-4"
           >
-            How Promote Me <span className="text-gradient-orange">Works</span>
+            How Seen HQ <span className="text-gradient-orange">Works</span>
           </motion.h1>
           <p className="text-muted-foreground text-lg max-w-xl mx-auto mb-8 font-body">
             From submission to social media - we handle everything.
