@@ -132,7 +132,7 @@ const HowItWorksPage = () => {
             Ready to get <span className="text-gradient-orange">promoted?</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-xl mx-auto mb-8 font-body">
-            Join businesses, restaurants, property sellers and more already on Promote Me.
+            Join businesses, restaurants, property sellers and more already on Seen HQ.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Button variant="hero" size="lg" asChild>

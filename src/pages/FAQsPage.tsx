@@ -117,7 +117,7 @@ const FAQsPage = () => {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Button variant="hero" size="lg" asChild>
-              <a href="mailto:hello@promoteme.co.uk">Contact Us</a>
+              <a href="mailto:hello@seenhq.co.uk">Contact Us</a>
             </Button>
             <Button variant="hero-ghost" size="lg" asChild>
               <Link to="/pricing">See Pricing</Link>

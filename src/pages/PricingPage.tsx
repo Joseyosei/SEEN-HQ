@@ -228,7 +228,7 @@ const PricingPage = () => {
             Ready to get <span className="text-gradient-orange">promoted?</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-xl mx-auto mb-8 font-body">
-            Join businesses across the UK already using Promote Me.
+            Join businesses across the UK already using Seen HQ.
           </p>
           <Button variant="hero" size="lg" asChild>
             <Link to="/submit">List Your Business Now</Link>

@@ -81,7 +81,7 @@ const CategoriesPage = () => {
               Contact us and we'll help you find the right fit.
             </p>
             <Button variant="hero" asChild>
-              <a href="mailto:hello@promoteme.co.uk">Get in Touch</a>
+              <a href="mailto:hello@seenhq.co.uk">Get in Touch</a>
             </Button>
           </div>
         </div>
