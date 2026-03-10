@@ -59,7 +59,7 @@ const FAQ_PAGE_ITEMS = [
   {
     question: "How do I contact you if I have an issue?",
     answer:
-      "Email us at hello@promoteme.co.uk or use the contact form on our website. We respond within 1 working day.",
+      "Email us at hello@seenhq.co.uk or use the contact form on our website. We respond within 1 working day.",
   },
 ];
 
