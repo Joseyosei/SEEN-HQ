@@ -30,11 +30,8 @@ const HowItWorks = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-heading font-bold mb-4">
-            How it <span className="text-gradient-orange">works</span>
+            Three simple steps to <span className="text-gradient-orange">get seen</span>
           </h2>
-          <p className="text-muted-foreground text-lg max-w-xl mx-auto">
-            Three simple steps to getting your listing promoted across social media.
-          </p>
         </motion.div>
 
         <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
@@ -45,16 +42,18 @@ const HowItWorks = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.15 }}
-              className="relative text-center p-8"
+              className="relative"
             >
-              <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-primary/10 text-primary mb-6">
-                <step.icon className="w-8 h-8" />
+              <div className="text-3xl font-heading font-extrabold text-primary mb-3">
+                {String(i + 1).padStart(2, "0")}
               </div>
-              <div className="absolute top-8 left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-gradient-orange flex items-center justify-center text-primary-foreground font-heading font-bold text-sm -mt-3 -ml-12">
-                {i + 1}
+              <div className="rounded-2xl border border-border bg-card p-8">
+                <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-primary/10 text-primary mb-6">
+                  <step.icon className="w-6 h-6" />
+                </div>
+                <h3 className="text-xl font-heading font-bold mb-3">{step.title}</h3>
+                <p className="text-muted-foreground font-body text-sm">{step.description}</p>
               </div>
-              <h3 className="text-xl font-heading font-bold mb-3">{step.title}</h3>
-              <p className="text-muted-foreground font-body">{step.description}</p>
             </motion.div>
           ))}
         </div>
