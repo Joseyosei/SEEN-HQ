@@ -5,15 +5,13 @@ import { Menu, X, Sun, Moon } from "lucide-react";
 import { useTheme } from "next-themes";
 import seenHqIcon from "@/assets/seen-hq-icon.jpg";
 
-const leftLinks = [
+const navLinks = [
   { label: "Categories", href: "/categories" },
+  { label: "Contact", href: "/contact" },
   { label: "How It Works", href: "/how-it-works" },
-  { label: "Pricing", href: "/pricing" },
-];
-
-const rightLinks = [
-  { label: "Results", href: "/results" },
   { label: "Media Hub", href: "/media-hub" },
+  { label: "Pricing", href: "/pricing" },
+  { label: "Results", href: "/results" },
 ];
 
 const Navbar = () => {
@@ -30,8 +28,6 @@ const Navbar = () => {
     return () => window.removeEventListener("scroll", handler);
   }, []);
 
-  const allLinks = [...leftLinks, ...rightLinks];
-
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
@@ -39,9 +35,17 @@ const Navbar = () => {
       }`}
     >
       <div className="container px-4 h-16 flex items-center justify-between">
-        {/* Left links */}
-        <div className="hidden md:flex items-center gap-6 flex-1">
-          {leftLinks.map((link) => (
+        {/* Logo on left */}
+        <Link to="/" className="flex items-center gap-2">
+          <img src={seenHqIcon} alt="Seen HQ" className="w-8 h-8 rounded-lg object-cover" />
+          <span className="text-xl font-heading font-extrabold">
+            Seen<span className="text-gradient-orange">HQ</span>
+          </span>
+        </Link>
+
+        {/* Desktop nav links */}
+        <div className="hidden md:flex items-center gap-6">
+          {navLinks.map((link) => (
             <Link
               key={link.href}
               to={link.href}
@@ -52,31 +56,8 @@ const Navbar = () => {
           ))}
         </div>
 
-        {/* Center logo */}
-        <Link to="/" className="flex items-center gap-2">
-          <img src={seenHqIcon} alt="Seen HQ" className="w-8 h-8 rounded-lg object-cover" />
-          <span className="text-xl font-heading font-extrabold">
-            Seen<span className="text-gradient-orange">HQ</span>
-          </span>
-        </Link>
-
-        {/* Right links + actions */}
-        <div className="hidden md:flex items-center gap-6 flex-1 justify-end">
-          {rightLinks.map((link) => (
-            <Link
-              key={link.href}
-              to={link.href}
-              className="text-sm font-body text-muted-foreground hover:text-foreground transition-colors"
-            >
-              {link.label}
-            </Link>
-          ))}
-          <Link
-            to="/contact"
-            className="text-sm font-body text-muted-foreground hover:text-foreground transition-colors"
-          >
-            Contact
-          </Link>
+        {/* Right actions */}
+        <div className="hidden md:flex items-center gap-3">
           {mounted && (
             <button
               onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
@@ -111,7 +92,7 @@ const Navbar = () => {
       {/* Mobile menu */}
       {open && (
         <div className="md:hidden bg-background/95 backdrop-blur-xl border-b border-border px-4 pb-6 space-y-4">
-          {allLinks.map((link) => (
+          {navLinks.map((link) => (
             <Link
               key={link.href}
               to={link.href}
@@ -121,13 +102,6 @@ const Navbar = () => {
               {link.label}
             </Link>
           ))}
-          <Link
-            to="/contact"
-            onClick={() => setOpen(false)}
-            className="block text-sm font-body text-muted-foreground"
-          >
-            Contact
-          </Link>
           <Button variant="hero" size="sm" className="w-full" asChild>
             <Link to="/submit" onClick={() => setOpen(false)}>List Your Business</Link>
           </Button>
