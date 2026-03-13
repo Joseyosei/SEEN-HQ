@@ -7,7 +7,7 @@ import { Label } from "@/components/ui/label";
 import { supabase } from "@/integrations/supabase/client";
 import { useToast } from "@/hooks/use-toast";
 import { Lock } from "lucide-react";
-import seenHqLogo from "@/assets/seen-hq-logo.jpg";
+import seenHqLogo from "@/assets/seen-hq-icon-mark.jpg";
 
 const AdminLogin = () => {
   const navigate = useNavigate();
