@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { useState, useEffect } from "react";
 import { Menu, X, Sun, Moon } from "lucide-react";
 import { useTheme } from "next-themes";
-import seenHqIcon from "@/assets/seen-hq-icon.jpg";
+import seenHqIcon from "@/assets/seen-hq-icon-mark.jpg";
 
 const navLinks = [
   { label: "Categories", href: "/categories" },
